@@ -39,8 +39,8 @@ Python, LangChain, Groq (`openai/gpt-oss-20b`), Tavily, BeautifulSoup and Stream
 You need Python 3.10 or newer, a [Groq API key](https://console.groq.com) and a [Tavily API key](https://tavily.com).
 
 ```bash
-git clone https://github.com/AzlanFaisalRaj/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/AzlanFaisalRaj/Multi-Agent-Research-System.git
+cd Multi-Agent-Research-System.git
 python -m venv .venv
 ```
 
